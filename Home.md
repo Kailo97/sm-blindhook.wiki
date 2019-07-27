@@ -1,7 +1,7 @@
 Look at [SteamDB](https://steamdb.info/patchnotes/?appid=730) to get latest CS:GO version nubmer and update date.
 
 Latest check:
-CS:GO version 1.37.0.1 (12.06.19)
+CS:GO version 1.37.0.7 (27.07.19)
 
 ### Version waterfall
 [1.1](https://github.com/Kailo97/sm-blindhook/releases/tag/v1.1) for 1.36.7.6 and higher (11.02.19)
